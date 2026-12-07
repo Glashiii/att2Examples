@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">att2Examples</string>
+    <string name="file_example">Выбор файла</string>
+    <string name="room_example">Заметки (Room)</string>
+    <string name="camera_example">Камера</string>
+    <string name="choose_file">Выбрать файл</string>
+    <string name="no_file_selected">Файл не выбран</string>
+    <string name="file_name_unavailable">Не удалось получить имя файла</string>
+    <string name="no_document_picker">На устройстве нет приложения для выбора файлов</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="photo_preview">Миниатюра снимка</string>
+    <string name="no_camera">На устройстве нет приложения камеры</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="add_comment">Добавить комментарий</string>
+    <string name="add_tag">Добавить тег</string>
+    <string name="new_tag">Создать тег</string>
+    <string name="no_available_tags">Нет доступных тегов для этой заметки</string>
+    <string name="note_comments">Комментарии:\n%1$s</string>
+    <string name="note_tags">Теги: %1$s</string>
+    <string name="save">Сохранить</string>
+    <string name="empty_input">Введите текст</string>
+</resources>

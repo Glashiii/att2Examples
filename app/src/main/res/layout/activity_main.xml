@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/open_file_example"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/file_example" />
+
+        <Button
+            android:id="@+id/open_room_example"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/room_example" />
+
+        <Button
+            android:id="@+id/open_camera_example"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/camera_example" />
+
+    </LinearLayout>
+</ScrollView>
